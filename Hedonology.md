@@ -6,7 +6,7 @@
 - caused by: fulfilment of a wish (dopamine)
 - instances:
     - 🟢 Orgasm
-    - 🟢 Happiness: Cognitive Acceptance `of anything / anyone / the world`
+    - 🟢 Happiness: Desiring (wanting) one's current status
     - 🟢 Food
     - 🟢 Desirable Temperature Change
     - 🟢 Thrill
@@ -19,7 +19,7 @@
 - instances:
     - 🔴 Disgust
     - 🔴 Headache
-    - 🔴 Anger: Cognitive Disacceptance `of anything / anyone / the world`
+    - 🔴 Anger: Despising (rejecting) one's current status
     - 🔴 Physical Pain
 
 > Unanswered question: Is fear painful?
